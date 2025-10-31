@@ -1,0 +1,14 @@
+server:
+  port: "8080"
+  environment: "development"
+
+database:
+  host: "127.0.0.1"
+  port: "3306"
+  username: "root"
+  password: ""  
+  dbname: "voting_system"
+
+jwt:
+  secret: "eV0t1ng2K25"
+  expire_time: 24
